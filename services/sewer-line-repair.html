@@ -20,40 +20,93 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Sewer Line Services",
-  "description": "Sewer line repair in Tulsa, OK: camera inspection, trenchless repair, full line replacement.",
-  "url": "https://tulsaplumbingco.com/services/sewer-line-repair.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Tulsa"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does sewer line repair cost in Tulsa?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Spot repairs in Tulsa typically run $1,500–$4,000; full line replacement usually runs $4,000–$12,000+ depending on length, depth, and method. A camera inspection first means you pay for the repair you actually need."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "What is trenchless sewer repair?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Trenchless methods (pipe bursting or lining) replace or reline the pipe through small access points instead of digging up your yard. Not every line qualifies — a camera inspection tells you."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What are signs my sewer line is failing?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Multiple drains backing up at once, gurgling toilets, sewage smells in the yard, soggy patches over the line, or recurring clogs that keep coming back after snaking."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/services/sewer-line-repair.html#webpage",
+      "url": "https://tulsaplumbingco.com/services/sewer-line-repair.html",
+      "name": "Sewer Line Repair in Tulsa, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/services/sewer-line-repair.html#service"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Do Tulsa's clay soils damage sewer lines?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — Oklahoma's expansive clay soil shifts with moisture, separating pipe joints in older lines and inviting root intrusion. It's one of the most common causes of sewer failures around Tulsa."}
+      "@type": "Service",
+      "@id": "https://tulsaplumbingco.com/services/sewer-line-repair.html#service",
+      "name": "Sewer Line Services",
+      "serviceType": "Sewer Line Services",
+      "description": "Sewer line repair in Tulsa, OK: camera inspection, trenchless repair, full line replacement.",
+      "provider": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/services/sewer-line-repair.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does sewer line repair cost in Tulsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spot repairs in Tulsa typically run $1,500–$4,000; full line replacement usually runs $4,000–$12,000+ depending on length, depth, and method. A camera inspection first means you pay for the repair you actually need."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is trenchless sewer repair?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trenchless methods (pipe bursting or lining) replace or reline the pipe through small access points instead of digging up your yard. Not every line qualifies — a camera inspection tells you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are signs my sewer line is failing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiple drains backing up at once, gurgling toilets, sewage smells in the yard, soggy patches over the line, or recurring clogs that keep coming back after snaking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Tulsa's clay soils damage sewer lines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — Oklahoma's expansive clay soil shifts with moisture, separating pipe joints in older lines and inviting root intrusion. It's one of the most common causes of sewer failures around Tulsa."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +137,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Sewer lines — Tulsa, OK</p>
       <h1>Sewer Line Repair in Tulsa, <span class="hl">Without the Guesswork</span></h1>
+      <p class="sub answer-first">Sewer line repair in Tulsa typically costs $1,500–$4,000, while full line replacement runs $4,000–$12,000 or more depending on depth, length, and surface restoration. Tulsa Plumbing Co matches you with one independent, licensed local pro who camera-inspects the line first, shows you the footage, and quotes the fix before any digging. Call (918) 268-9648 — sewer backups are treated as emergencies, answered 24/7.</p>
       <p class="sub">Recurring backups? Sewage smells? Our Tulsa sewer pros camera-inspect your line, show you the footage, and quote the right fix — from spot repairs to trenchless replacement.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -213,7 +267,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

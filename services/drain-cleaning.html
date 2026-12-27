@@ -20,40 +20,93 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Drain Cleaning",
-  "description": "Drain cleaning in Tulsa, OK: clogged drains, hydro-jetting, camera inspection, main-line clearing.",
-  "url": "https://tulsaplumbingco.com/services/drain-cleaning.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Tulsa"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does drain cleaning cost in Tulsa?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Simple sink or tub clogs in Tulsa typically run $150–$300; main-line clearing with a camera inspection usually runs $250–$500. You'll always approve the price before work starts."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "Will chemical drain cleaners fix my clog?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Usually not — and they can damage pipes and create hazards for whoever works on the drain next. Mechanical clearing or hydro-jetting solves the actual blockage."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Why do my drains keep clogging in Tulsa?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Tree roots invading older clay or cast-iron sewer laterals are a top cause in Tulsa's older neighborhoods, along with grease buildup in kitchen lines. A camera inspection finds the real reason."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/services/drain-cleaning.html#webpage",
+      "url": "https://tulsaplumbingco.com/services/drain-cleaning.html",
+      "name": "Drain Cleaning in Tulsa, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/services/drain-cleaning.html#service"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What is hydro-jetting and do I need it?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Hydro-jetting uses high-pressure water to scour the inside of the pipe — it's the best fix for grease, sludge, and root-heavy lines. A pro can tell you whether a standard auger or a jetting is right for your clog."}
+      "@type": "Service",
+      "@id": "https://tulsaplumbingco.com/services/drain-cleaning.html#service",
+      "name": "Drain Cleaning",
+      "serviceType": "Drain Cleaning",
+      "description": "Drain cleaning in Tulsa, OK: clogged drains, hydro-jetting, camera inspection, main-line clearing.",
+      "provider": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/services/drain-cleaning.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does drain cleaning cost in Tulsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simple sink or tub clogs in Tulsa typically run $150–$300; main-line clearing with a camera inspection usually runs $250–$500. You'll always approve the price before work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will chemical drain cleaners fix my clog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not — and they can damage pipes and create hazards for whoever works on the drain next. Mechanical clearing or hydro-jetting solves the actual blockage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do my drains keep clogging in Tulsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tree roots invading older clay or cast-iron sewer laterals are a top cause in Tulsa's older neighborhoods, along with grease buildup in kitchen lines. A camera inspection finds the real reason."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is hydro-jetting and do I need it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hydro-jetting uses high-pressure water to scour the inside of the pipe — it's the best fix for grease, sludge, and root-heavy lines. A pro can tell you whether a standard auger or a jetting is right for your clog."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +137,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Drain cleaning — Tulsa, OK</p>
       <h1>Clogged Drain in Tulsa? <span class="hl">Cleared Fast, Done Right</span></h1>
+      <p class="sub answer-first">Drain cleaning in Tulsa typically costs $150–$300 for a standard sink, tub, or shower clearing, and $250–$500 for main-line clearing with a camera inspection. Tulsa Plumbing Co matches you with one independent, licensed local pro who finds the actual blockage — grease, roots, or a broken lateral — and confirms the price before work starts. Call (918) 268-9648; emergencies are answered 24/7.</p>
       <p class="sub">Slow sinks, gurgling tubs, backed-up main lines — our Tulsa drain pros find the real cause with camera inspection and clear it for good, not just for a week.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -214,7 +268,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

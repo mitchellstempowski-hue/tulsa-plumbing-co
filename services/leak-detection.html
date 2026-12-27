@@ -20,40 +20,93 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Leak Detection",
-  "description": "Leak detection in Tulsa, OK: slab leaks, hidden wall leaks, acoustic and thermal detection.",
-  "url": "https://tulsaplumbingco.com/services/leak-detection.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Tulsa"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does leak detection cost in Tulsa?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Professional leak detection in Tulsa typically runs $150–$400 depending on the situation; slab-leak location and repair are quoted separately. You'll always approve the price first."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "What are signs of a slab leak?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Hot spots on the floor, unexplained high water bills, the sound of running water when nothing's on, damp carpet or flooring, and cracks in walls or flooring."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How do plumbers find leaks without tearing up walls?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Acoustic listening equipment, thermal imaging, and moisture meters pinpoint the leak's location so the repair opening is small and targeted."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/services/leak-detection.html#webpage",
+      "url": "https://tulsaplumbingco.com/services/leak-detection.html",
+      "name": "Leak Detection in Tulsa, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/services/leak-detection.html#service"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Are slab leaks common in Tulsa?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — many Tulsa homes sit on slab foundations over expansive clay soil that shifts, stressing the pipes underneath. Early detection saves thousands in water damage."}
+      "@type": "Service",
+      "@id": "https://tulsaplumbingco.com/services/leak-detection.html#service",
+      "name": "Leak Detection",
+      "serviceType": "Leak Detection",
+      "description": "Leak detection in Tulsa, OK: slab leaks, hidden wall leaks, acoustic and thermal detection.",
+      "provider": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/services/leak-detection.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does leak detection cost in Tulsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Professional leak detection in Tulsa typically runs $150–$400 depending on the situation; slab-leak location and repair are quoted separately. You'll always approve the price first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are signs of a slab leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hot spots on the floor, unexplained high water bills, the sound of running water when nothing's on, damp carpet or flooring, and cracks in walls or flooring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do plumbers find leaks without tearing up walls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Acoustic listening equipment, thermal imaging, and moisture meters pinpoint the leak's location so the repair opening is small and targeted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are slab leaks common in Tulsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — many Tulsa homes sit on slab foundations over expansive clay soil that shifts, stressing the pipes underneath. Early detection saves thousands in water damage."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +137,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Leak detection — Tulsa, OK</p>
       <h1>Hidden Leak in Tulsa? <span class="hl">Found Fast, Fixed Right</span></h1>
+      <p class="sub answer-first">Professional leak detection in Tulsa typically costs $150–$400 for a detection visit, with slab-leak location quoted separately once the leak is found. Tulsa Plumbing Co matches you with one independent, licensed local pro who uses acoustic and thermal equipment to pinpoint hidden and slab leaks without demolition guessing. You approve every price before work starts. Call (918) 268-9648 — emergencies are answered 24/7.</p>
       <p class="sub">Water bill climbing for no reason? Warm spots on the floor? Our Tulsa leak-detection pros pinpoint slab and hidden leaks with acoustic and thermal equipment — no demolition guessing.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -212,7 +266,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

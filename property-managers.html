@@ -20,29 +20,79 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co",
-  "description": "Connecting Tulsa-area homeowners, landlords, and property managers with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
-  "url": "https://tulsaplumbingco.com/property-managers.html",
-  "telephone": "+1-918-268-9648",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Tulsa",
-    "addressRegion": "OK",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {"@type": "City", "name": "Tulsa"},
-    {"@type": "City", "name": "Broken Arrow"},
-    {"@type": "City", "name": "Owasso"},
-    {"@type": "City", "name": "Jenks"},
-    {"@type": "City", "name": "Bixby"},
-    {"@type": "City", "name": "Sapulpa"},
-    {"@type": "City", "name": "Sand Springs"},
-    {"@type": "City", "name": "Claremore"}
-  ],
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
+  "@graph": [
+    {
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tulsa",
+        "addressRegion": "OK",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Tulsa"
+        },
+        {
+          "@type": "City",
+          "name": "Broken Arrow"
+        },
+        {
+          "@type": "City",
+          "name": "Owasso"
+        },
+        {
+          "@type": "City",
+          "name": "Jenks"
+        },
+        {
+          "@type": "City",
+          "name": "Bixby"
+        },
+        {
+          "@type": "City",
+          "name": "Sapulpa"
+        },
+        {
+          "@type": "City",
+          "name": "Sand Springs"
+        },
+        {
+          "@type": "City",
+          "name": "Claremore"
+        }
+      ],
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/property-managers.html#webpage",
+      "url": "https://tulsaplumbingco.com/property-managers.html",
+      "name": "Plumbing for Landlords &amp; Property Managers in Tulsa, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -72,6 +122,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">For landlords &amp; property managers</p>
       <h1>Plumbing Help for Tulsa <span class="hl">Landlords &amp; Property Managers</span></h1>
+      <p class="sub answer-first">For Tulsa landlords and property managers, Tulsa Plumbing Co is a free matching service: one call to (918) 268-9648 puts a tenant's plumbing problem with one independent, licensed local pro. Drain clearing typically runs $150–$300, leak repairs $200–$600, and water heater replacement $1,200–$2,500 installed. The pro quotes a flat price, you approve it before work starts, and there is no contract, monthly fee, or markup.</p>
       <p class="sub">One call or text covers every unit you manage — no more 2 AM tenant emergencies landing on you alone. Your tenant gets matched with one local pro, and you approve the flat price before a single wrench turns.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -183,7 +234,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

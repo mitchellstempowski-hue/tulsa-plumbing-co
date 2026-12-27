@@ -20,45 +20,87 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Claremore",
-  "description": "Plumbing services in Claremore, OK: emergency repairs, drain cleaning, water heaters, leak detection, sewer lines.",
-  "url": "https://tulsaplumbingco.com/areas/claremore.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Claremore"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Do you offer emergency plumbing in Claremore?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — burst pipes, major leaks, and sewer backups in Claremore get 24/7 emergency response, including nights, weekends, and holidays."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Claremore"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "How fast can a plumber reach my Claremore home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Emergencies are prioritized — many Claremore calls see a pro within hours. Standard appointments are usually available within 24–48 hours."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What plumbing problems are common in Claremore?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Hard water scaling fixtures and shortening water heater life, aging galvanized lines in the historic homes near downtown, and freeze splits during Rogers County cold snaps."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/areas/claremore.html#webpage",
+      "url": "https://tulsaplumbingco.com/areas/claremore.html",
+      "name": "Plumber in Claremore, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How much does a plumber cost in Claremore?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Most residential service calls run $150–$500. Drain clearing typically runs $150–$300, and a standard water heater replacement runs $1,200–$2,500 installed. Larger work is quoted upfront before anything starts."}
-    },
-    {
-      "@type": "Question",
-      "name": "Are the plumbers you send licensed and insured?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — we only connect you with professionals who are licensed per Oklahoma requirements and carry liability insurance. Always ask your pro for their license number; any reputable plumber provides it happily."}
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/areas/claremore.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer emergency plumbing in Claremore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — burst pipes, major leaks, and sewer backups in Claremore get 24/7 emergency response, including nights, weekends, and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can a plumber reach my Claremore home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Emergencies are prioritized — many Claremore calls see a pro within hours. Standard appointments are usually available within 24–48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What plumbing problems are common in Claremore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hard water scaling fixtures and shortening water heater life, aging galvanized lines in the historic homes near downtown, and freeze splits during Rogers County cold snaps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a plumber cost in Claremore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most residential service calls run $150–$500. Drain clearing typically runs $150–$300, and a standard water heater replacement runs $1,200–$2,500 installed. Larger work is quoted upfront before anything starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the plumbers you send licensed and insured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — we only connect you with professionals who are licensed per Oklahoma requirements and carry liability insurance. Always ask your pro for their license number; any reputable plumber provides it happily."
+          }
+        }
+      ]
     }
   ]
 }
@@ -89,6 +131,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Claremore, Oklahoma</p>
       <h1>Plumber in Claremore, <span class="hl">OK — Fast &amp; Reliable</span></h1>
+      <p class="sub answer-first">In Claremore, most residential plumbing service calls run $150–$500: drain clearing typically costs $150–$300, leak repairs $200–$600, and water heater replacement $1,200–$2,500 installed. Tulsa Plumbing Co matches homeowners in the Rogers County seat — from early-1900s homes near downtown to new subdivisions off Highway 20 — with one independent, licensed local pro who confirms a flat price first. Call (918) 268-9648, answered 24/7.</p>
       <p class="sub">From the historic streets around the Will Rogers Memorial to the fast-growing subdivisions off Highway 20, our pros handle Claremore plumbing emergencies, repairs, and installs — most jobs scheduled same-day.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -196,7 +239,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

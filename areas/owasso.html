@@ -20,40 +20,79 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Owasso",
-  "description": "Plumbing services in Owasso, OK: emergency repairs, drain cleaning, water heaters, leak detection, sewer lines.",
-  "url": "https://tulsaplumbingco.com/areas/owasso.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Owasso"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Do you offer emergency plumbing in Owasso?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — burst pipes, major leaks, and sewer backups in Owasso get 24/7 emergency response, including nights, weekends, and holidays."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Owasso"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "How fast can a plumber reach my Owasso home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Emergencies are prioritized — many Owasso calls see a pro within hours. Standard appointments are usually available within 24–48 hours."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What plumbing problems are common in Owasso?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Water-heater sediment from mineral-heavy water, builder-grade fixture and valve failures in newer subdivisions, and irrigation-line leaks."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/areas/owasso.html#webpage",
+      "url": "https://tulsaplumbingco.com/areas/owasso.html",
+      "name": "Plumber in Owasso, OK | 24/7 Service | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How much does a plumber cost in Owasso?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."}
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/areas/owasso.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer emergency plumbing in Owasso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — burst pipes, major leaks, and sewer backups in Owasso get 24/7 emergency response, including nights, weekends, and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can a plumber reach my Owasso home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Emergencies are prioritized — many Owasso calls see a pro within hours. Standard appointments are usually available within 24–48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What plumbing problems are common in Owasso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Water-heater sediment from mineral-heavy water, builder-grade fixture and valve failures in newer subdivisions, and irrigation-line leaks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a plumber cost in Owasso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +123,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Owasso, Oklahoma</p>
       <h1>Plumber in Owasso, <span class="hl">OK — Fast &amp; Reliable</span></h1>
+      <p class="sub answer-first">In Owasso, most residential plumbing service calls run $150–$500: drain clearing typically costs $150–$300, leak repairs $200–$600, and water heater replacement $1,200–$2,500 installed. Tulsa Plumbing Co matches homeowners in this fast-growing suburb north of Tulsa, from the Redbud District to the new builds along 116th Street, with one independent, licensed local pro who confirms a flat price first. Call (918) 268-9648, answered 24/7.</p>
       <p class="sub">One of the fastest-growing suburbs north of Tulsa — and our pros are here for all of it. Emergencies answered 24/7, most jobs scheduled same-day.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -186,7 +226,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

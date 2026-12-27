@@ -20,40 +20,93 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Water Heater Services",
-  "description": "Water heater repair and installation in Tulsa, OK: tank and tankless, same-day replacement options.",
-  "url": "https://tulsaplumbingco.com/services/water-heater-repair-installation.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Tulsa"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does water heater replacement cost in Tulsa?",
-      "acceptedAnswer": {"@type": "Answer", "text": "A standard 40–50 gallon tank replacement in Tulsa typically runs $1,200–$2,500 installed; tankless installations run higher depending on gas line and venting needs. You'll always approve the quote first."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "How do I know if my water heater needs replacing?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Age over 10 years, rusty water, rumbling or popping noises, water around the base, or hot water that runs out fast. A pro can tell you whether a repair buys meaningful time."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Tank or tankless — which is better for a Tulsa home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Tankless saves space and energy and never runs out, but costs more upfront and may need gas-line upgrades. Tanks are cheaper and simpler. A pro sizes either to your household's real hot-water use."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/services/water-heater-repair-installation.html#webpage",
+      "url": "https://tulsaplumbingco.com/services/water-heater-repair-installation.html",
+      "name": "Water Heater Repair in Tulsa, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/services/water-heater-repair-installation.html#service"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Does Tulsa's hard water damage water heaters?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — mineral-heavy water leaves sediment that shortens tank life and cuts efficiency. Annual flushing helps; a pro can check your anode rod and sediment level."}
+      "@type": "Service",
+      "@id": "https://tulsaplumbingco.com/services/water-heater-repair-installation.html#service",
+      "name": "Water Heater Services",
+      "serviceType": "Water Heater Services",
+      "description": "Water heater repair and installation in Tulsa, OK: tank and tankless, same-day replacement options.",
+      "provider": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Tulsa"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/services/water-heater-repair-installation.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does water heater replacement cost in Tulsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard 40–50 gallon tank replacement in Tulsa typically runs $1,200–$2,500 installed; tankless installations run higher depending on gas line and venting needs. You'll always approve the quote first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if my water heater needs replacing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Age over 10 years, rusty water, rumbling or popping noises, water around the base, or hot water that runs out fast. A pro can tell you whether a repair buys meaningful time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tank or tankless — which is better for a Tulsa home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tankless saves space and energy and never runs out, but costs more upfront and may need gas-line upgrades. Tanks are cheaper and simpler. A pro sizes either to your household's real hot-water use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Tulsa's hard water damage water heaters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — mineral-heavy water leaves sediment that shortens tank life and cuts efficiency. Annual flushing helps; a pro can check your anode rod and sediment level."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +137,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Water heaters — Tulsa, OK</p>
       <h1>No Hot Water in Tulsa? <span class="hl">Fixed Today</span></h1>
+      <p class="sub answer-first">Water heater replacement in Tulsa typically costs $1,200–$2,500 installed for a standard tank unit; tankless installations are quoted per home because gas lines and venting vary. Repairs are quoted flat after diagnosis, and you approve the price before work starts. Tulsa Plumbing Co matches you with one independent, licensed local pro. Call (918) 268-9648 — no-hot-water calls are answered 24/7.</p>
       <p class="sub">Cold showers and lukewarm dishwater end here. Our Tulsa water heater pros repair and replace tank and tankless units — with same-day replacement options when yours is done.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -213,7 +267,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

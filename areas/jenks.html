@@ -20,40 +20,79 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Jenks",
-  "description": "Plumbing services in Jenks, OK: emergency repairs, drain cleaning, water heaters, leak detection, sewer lines.",
-  "url": "https://tulsaplumbingco.com/areas/jenks.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Jenks"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Do you offer emergency plumbing in Jenks?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — burst pipes, major leaks, and sewer backups in Jenks get 24/7 emergency response, including nights, weekends, and holidays."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Jenks"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "How fast can a plumber reach my Jenks home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Emergencies are prioritized — many Jenks calls see a pro within hours. Standard appointments are usually available within 24–48 hours."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What plumbing problems are common in Jenks?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Older homes near downtown with aging supply and sewer lines, plus hard-water sediment and slab leaks in the newer south-Jenks subdivisions."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/areas/jenks.html#webpage",
+      "url": "https://tulsaplumbingco.com/areas/jenks.html",
+      "name": "Plumber in Jenks, OK | 24/7 Service | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How much does a plumber cost in Jenks?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."}
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/areas/jenks.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer emergency plumbing in Jenks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — burst pipes, major leaks, and sewer backups in Jenks get 24/7 emergency response, including nights, weekends, and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can a plumber reach my Jenks home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Emergencies are prioritized — many Jenks calls see a pro within hours. Standard appointments are usually available within 24–48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What plumbing problems are common in Jenks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Older homes near downtown with aging supply and sewer lines, plus hard-water sediment and slab leaks in the newer south-Jenks subdivisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a plumber cost in Jenks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +123,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Jenks, Oklahoma</p>
       <h1>Plumber in Jenks, <span class="hl">OK — Fast &amp; Reliable</span></h1>
+      <p class="sub answer-first">In Jenks, most residential plumbing service calls run $150–$500: drain clearing typically costs $150–$300, leak repairs $200–$600, and water heater replacement $1,200–$2,500 installed. Tulsa Plumbing Co matches Jenks homeowners — century-old pipes near Main Street and brand-new builds alike — with one independent, licensed local pro who confirms a flat price before work starts. Call (918) 268-9648, answered 24/7 for emergencies.</p>
       <p class="sub">From the antique shops on Main Street to the family neighborhoods by the Oklahoma Aquarium, our pros keep Jenks plumbing flowing — emergencies answered 24/7.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -186,7 +226,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>

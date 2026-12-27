@@ -37,6 +37,16 @@
   var QUOTE_ENDPOINT = "https://formsubmit.co/ajax/b77fc05b4ad60a601ad2911573ae0eeb"; // FormSubmit alias for the business inbox
   var form = document.getElementById("quoteForm");
   if (form) {
+    // Attribution: first page this session landed on + external referrer.
+    // Extra fields only — the endpoint ignores fields it does not use.
+    var landingEl = form.querySelector('[name="landing_page"]');
+    var referrerEl = form.querySelector('[name="referrer"]');
+    try {
+      var landing = sessionStorage.getItem("tpc_landing_page");
+      if (!landing) { landing = location.href; sessionStorage.setItem("tpc_landing_page", landing); }
+      if (landingEl) landingEl.value = landing;
+    } catch (e) { if (landingEl) landingEl.value = location.href; }
+    if (referrerEl) referrerEl.value = document.referrer || "";
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var err = form.querySelector(".form-error");
@@ -67,7 +77,7 @@
       if (name.length < 2) return showErr("Please enter your name.");
       if (!/^[+()\-.\s\d]{7,20}$/.test(phone)) return showErr("Please enter a valid phone number so we can reach you.");
 
-      var payload = { name: name, phone: phone, service: service, details: details, page: location.href, ts: new Date().toISOString(), _subject: "New quote request — Tulsa Plumbing Co", _template: "table", _captcha: "false", _honey: "" };
+      var payload = { name: name, phone: phone, service: service, details: details, page: location.href, landing_page: landingEl ? landingEl.value : location.href, referrer: referrerEl ? referrerEl.value : (document.referrer || ""), ts: new Date().toISOString(), _subject: "New quote request — Tulsa Plumbing Co", _template: "table", _captcha: "false", _honey: "" };
 
       // Attempt real POST. On failure we show an honest error — never a fake success.
       fetch(QUOTE_ENDPOINT, {

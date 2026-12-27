@@ -20,40 +20,79 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Tulsa Plumbing Co — Sand Springs",
-  "description": "Plumbing services in Sand Springs, OK: emergency repairs, drain cleaning, water heaters, leak detection, sewer lines.",
-  "url": "https://tulsaplumbingco.com/areas/sand-springs.html",
-  "telephone": "+1-918-268-9648",
-  "areaServed": {"@type": "City", "name": "Sand Springs"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Do you offer emergency plumbing in Sand Springs?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — burst pipes, major leaks, and sewer backups in Sand Springs get 24/7 emergency response, including nights, weekends, and holidays."}
+      "@type": "Plumber",
+      "@id": "https://tulsaplumbingco.com/#business",
+      "name": "Tulsa Plumbing Co",
+      "description": "Connecting Tulsa-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "url": "https://tulsaplumbingco.com/",
+      "telephone": "+1-918-268-9648",
+      "areaServed": {
+        "@type": "City",
+        "name": "Sand Springs"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "$$"
     },
     {
-      "@type": "Question",
-      "name": "How fast can a plumber reach my Sand Springs home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Emergencies are prioritized — many Sand Springs calls see a pro within hours. Standard appointments are usually available within 24–48 hours."}
+      "@type": "WebSite",
+      "@id": "https://tulsaplumbingco.com/#website",
+      "url": "https://tulsaplumbingco.com/",
+      "name": "Tulsa Plumbing Co",
+      "publisher": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What plumbing problems are common in Sand Springs?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Aging galvanized and cast-iron pipes in the historic housing stock, root intrusion in older sewer laterals, and hard-water sediment in water heaters."}
+      "@type": "WebPage",
+      "@id": "https://tulsaplumbingco.com/areas/sand-springs.html#webpage",
+      "url": "https://tulsaplumbingco.com/areas/sand-springs.html",
+      "name": "Plumber in Sand Springs, OK | Tulsa Plumbing Co",
+      "isPartOf": {
+        "@id": "https://tulsaplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://tulsaplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How much does a plumber cost in Sand Springs?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."}
+      "@type": "FAQPage",
+      "@id": "https://tulsaplumbingco.com/areas/sand-springs.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer emergency plumbing in Sand Springs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — burst pipes, major leaks, and sewer backups in Sand Springs get 24/7 emergency response, including nights, weekends, and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can a plumber reach my Sand Springs home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Emergencies are prioritized — many Sand Springs calls see a pro within hours. Standard appointments are usually available within 24–48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What plumbing problems are common in Sand Springs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aging galvanized and cast-iron pipes in the historic housing stock, root intrusion in older sewer laterals, and hard-water sediment in water heaters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a plumber cost in Sand Springs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."
+          }
+        }
+      ]
     }
   ]
 }
@@ -84,6 +123,7 @@
     <div class="container">
       <p class="eyebrow" style="color:#ffb37e">Sand Springs, Oklahoma</p>
       <h1>Plumber in Sand Springs, <span class="hl">OK — Fast &amp; Reliable</span></h1>
+      <p class="sub answer-first">In Sand Springs, most residential plumbing service calls run $150–$500: drain clearing typically costs $150–$300, leak repairs $200–$600, and water heater replacement $1,200–$2,500 installed. Tulsa Plumbing Co matches Sand Springs homeowners — including the town's older character homes along the Keystone corridor — with one independent, licensed local pro who confirms a flat price before work starts. Call (918) 268-9648, answered 24/7 for emergencies.</p>
       <p class="sub">Historic homes need plumbers who respect them. Our pros serve Sand Springs from downtown to the Keystone corridor — emergencies answered 24/7.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+19182689648"><span class="icon" aria-hidden="true">&#9742;</span> Call (918) 268-9648</a>
@@ -186,7 +226,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a></p>
+      <p>&copy; <span data-year>2026</span> Tulsa Plumbing Co. All rights reserved. | <a href="/#quote">Free Quote</a> | <a href="/pricing.html">Pricing</a> | <a href="/permits.html">Permits &amp; Licensing</a> | <a href="/about.html">How We Work</a></p>
       <p>Tulsa Plumbing Co is a referral service connecting homeowners with independent licensed plumbing professionals in the Tulsa, Oklahoma area. Plumbing work is performed by the independent professional you hire, who is solely responsible for licensing, insurance, and workmanship.</p>
     </div>
   </div>
