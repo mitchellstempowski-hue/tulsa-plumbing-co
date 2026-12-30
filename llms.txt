@@ -38,3 +38,7 @@ Tulsa, Broken Arrow, Owasso, Jenks, Bixby, Sapulpa, Sand Springs, and Claremore,
 - Requests go to ONE matched pro — never sold to a list.
 - Pros referred are licensed per Oklahoma requirements and carry liability insurance; homeowners should always ask the pro for their license number.
 - Emergency requests are answered 24/7, including weekends and holidays; pros aim for same-day service, often within hours.
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://tulsaplumbingco.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
