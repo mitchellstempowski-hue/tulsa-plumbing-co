@@ -1,6 +1,6 @@
 # Tulsa Plumbing Co
 
-> Tulsa Plumbing Co is a plumbing referral and matching service for the Tulsa, Oklahoma metro. Homeowners call one number and are matched with ONE licensed, insured local plumbing company — requests are never sold or shared with a list of companies. The matched pro sets and confirms a flat price before any work starts; the homeowner pays only the pro they hire.
+> Tulsa Plumbing Co is a plumbing referral and matching service for the Tulsa, Oklahoma metro. Homeowners call or text one number and are matched with ONE licensed, insured local plumbing company — requests are never sold or shared with a list of companies. The matched pro sets and confirms a flat price before any work starts; the homeowner pays only the pro they hire.
 
 ## Contact
 - Phone / text: +1 (918) 268-9648 (answered 24/7 for emergencies)
@@ -11,7 +11,7 @@
 Tulsa, Broken Arrow, Owasso, Jenks, Bixby, Sapulpa, Sand Springs, and Claremore, Oklahoma.
 
 ## How it works
-1. Homeowner calls or submits the quote form describing the problem.
+1. Homeowner calls, texts, or submits the quote form describing the problem.
 2. Tulsa Plumbing Co matches them with one available, licensed local pro.
 3. The pro calls back fast (The Callback Promise: if the matched pro doesn't call back when promised, we re-match with another pro, free).
 4. The pro quotes a flat price; work starts only after the homeowner approves it.
